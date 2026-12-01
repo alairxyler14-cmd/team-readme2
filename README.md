@@ -1,6 +1,6 @@
 # Team Name
 ## About
-My name our names are Xyler and Jia, we are Grade-9 Sodium students from PSHS-SRC.
+My name our names are Xyler and Jia, we are Grade-9 Sodium students from PSHS-SRC. Our courses are Computer Science (CS), from the section "Sodium" and our instructor for this activity is sir Kyle.
 ## Members
 - XYLER AIRONN P. ALAIR | HEAD CODER | [alairxyler14-cmd](https://github.com)
 - JIA ANGELINE UNTAL | CONTRIBUTOR | [JiaAngelineUntal](https://github.com)
