@@ -8,6 +8,8 @@ My name our names are Xyler and Jia, we are Grade-9 Sodium students from PSHS-SR
 - GitHub
 - Google Chrome
 - VS Code
+## Meeting Schedule
+- MONDAY THROUGH TUESDAY | 7:15 AM - 4:15 PM
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
