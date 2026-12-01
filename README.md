@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+My name is Xyler, I am a Grade-9 Sodium student from PSHS-SRC.
 ## Members
 - XYLER AIRONN P. ALAIR | HEAD CODER | [alairxyler14-cmd](https://github.com)
 - JIA ANGELINE UNTAL | CONTRIBUTOR | [JiaAngelineUntal](https://github.com)
