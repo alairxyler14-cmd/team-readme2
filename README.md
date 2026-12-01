@@ -1,11 +1,4 @@
 # Team Name
-## Table of Contents
-- [About](#about)
-- [Members](#members)
-- [Contact](#contact)
-- [Learning Goals](#learning-goals)
-- [Tools We Use](#tools-we-use)
-- [Meeting Schedule](#meeting-schedule)
 ## About
 My name our names are Xyler and Jia, we are Grade-9 Sodium students from PSHS-SRC. Our courses are Computer Science (CS), from the section "Sodium" and our instructor for this activity is sir Kyle.
 ## Members
