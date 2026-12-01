@@ -4,6 +4,8 @@ My name our names are Xyler and Jia, we are Grade-9 Sodium students from PSHS-SR
 ## Members
 - XYLER AIRONN P. ALAIR | HEAD CODER | [alairxyler14-cmd](https://github.com)
 - JIA ANGELINE UNTAL | CONTRIBUTOR | [JiaAngelineUntal](https://github.com)
+## Meeting Schedule
+- MONDAY THROUGH TUESDAY | 7:15 AM - 4:15 PM
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
